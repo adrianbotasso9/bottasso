@@ -29,24 +29,18 @@ está en `src/` o el perfil de instalación, se subirá normalmente.
 
 ## Cómo contribuir
 
-1. **Fork** este repositorio.
-2. **Clona** tu fork e instala las dependencias necesarias (`git`, `make`,
-   `pacman`, `mkarchiso`, `python3`, `pyqt6`, `kdebase`…).
-3. **Crea una rama** desde `main` para tu cambio:
+1. **Fork** y **clona** este repositorio.
+2. **Crea una rama** desde `main` para tu cambio:
    ```bash
    git checkout -b feature/su-cambio
    ```
-4. **Edita los ficheros fuente.** Únicamente editan los ficheros de:
-   * `src/`
-   * `bottasso-iso/bottasso-installer/`
-   * `bottasso-iso/bottasso/`
-   * `scripts/`
-5. **Comprueba** antes de subir:
+3. **Edita únicamente los ficheros fuente:** `src/`, `bottasso-iso/bottasso-installer/`, `bottasso-iso/bottasso/` y `scripts/`.
+4. **Revisa** antes de subir:
    * `bash -n scripts/rebrand.sh`
-   * Revisa los cambios con `git status` y `git diff`.
-6. **Commitea** y envía un **Pull Request** a `main`.
-   * Usa un mensaje de commit en español (o en inglés) y describe qué hace.
-   * Abre la descripción del PR indicando el objetivo y cómo probarlo.
+   * `python3 -m py_compile` en el instalador
+   * `git status` y `git diff`
+5. **Commitea** y envía un **Pull Request** a `main`. Usa un mensaje claro y describe el objetivo y cómo probarlo.
+6. **No metas artefactos** de compilación (`*.iso`, `out/`, `work/`, `*.log`) — ya están en `.gitignore`.
 
 ## Cómo probar el rebrand en un sistema vivo
 
